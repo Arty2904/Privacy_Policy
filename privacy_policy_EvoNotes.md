@@ -38,7 +38,7 @@ This document explains **what** data we collect, **why** we collect it, **where*
 |---|---|
 | App version, package name (`evonotes`) | Version check, deciding whether to suggest or force an update |
 | "Ping" on app start: anonymous device identifier (Android ID — unique to the device and this app, not an advertising identifier), device model (manufacturer and model, e.g. "Google Pixel 9 Pro"), app version, time of launch | Counting installations and active devices (a reinstall on the same phone is not counted as a new device), basic availability monitoring, checking which devices the app runs on |
-| "Ping" when the web version (evonotes.avzory.tech) is opened while signed in: your account, browser name (e.g. "Chrome", "Firefox"), app version, time of opening. The Android ID and device model are not collected on the website | Counting web users (the first sign-in on the website counts as an installation, later ones as visits), checking which browsers the website runs in |
+| "Ping" when the web version (evonotes.avzory.com) is opened while signed in: your account, browser name (e.g. "Chrome", "Firefox"), app version, time of opening. The Android ID and device model are not collected on the website | Counting web users (the first sign-in on the website counts as an installation, later ones as visits), checking which browsers the website runs in |
 | OS-level notification permission state | Showing local reminders for events and to-dos |
 
 We do **not** collect: precise location, contacts, advertising identifiers, browsing history, microphone audio outside of recordings you explicitly create, or analytics about how you tap inside the app.
@@ -69,7 +69,7 @@ Instead of our server, you can sync through your own Google Drive or Yandex Disk
 ## 4. Where Your Data Is Stored
 
 - **On your device**: in the app's private storage (SQLite + SharedPreferences). Other apps cannot read it.
-- **On our server** (`avzory.tech`, EU/Russia region): account record and a synced copy of your content, kept while your account exists.
+- **On our server** (`avzory.com`, EU/Russia region): account record and a synced copy of your content, kept while your account exists.
 - **In your Google Drive or Yandex Disk**: if you choose disk sync (section 2.5) — your content and its copies for the last 7 days, kept until you delete them.
 - **Google / Firebase**: if you use Google Sign-In, Google authenticates you according to its own privacy policy (https://policies.google.com/privacy). We receive only your email, name, and a one-time ID token.
 - **GitHub** (`Arty2904/Config`): we host *only* the public update configuration there (minimum version, update links, server URL). No user data is sent to GitHub.
@@ -166,7 +166,7 @@ EvoNotes — это персональный органайзер для зам�
 |---|---|
 | Версия приложения, имя пакета (`evonotes`) | Проверка версии, решение о soft/force обновлении |
 | «Пинг» при запуске: анонимный идентификатор устройства (Android ID — свой у устройства и этого приложения, не рекламный идентификатор), модель устройства (производитель и модель, например «Google Pixel 9 Pro»), версия приложения, время запуска | Подсчёт установок и активных устройств (переустановка на том же телефоне не считается новым устройством), базовый мониторинг доступности, понимание, на каких устройствах работает приложение |
-| «Пинг» при открытии веб-версии (evonotes.avzory.tech) после входа: ваш аккаунт, название браузера (например «Chrome», «Firefox»), версия приложения, время открытия. Android ID и модель устройства на сайте не собираются | Подсчёт пользователей сайта (первый вход на сайт — установка, следующие — входы), понимание, в каких браузерах работает сайт |
+| «Пинг» при открытии веб-версии (evonotes.avzory.com) после входа: ваш аккаунт, название браузера (например «Chrome», «Firefox»), версия приложения, время открытия. Android ID и модель устройства на сайте не собираются | Подсчёт пользователей сайта (первый вход на сайт — установка, следующие — входы), понимание, в каких браузерах работает сайт |
 | Состояние системного разрешения на уведомления | Показ локальных напоминаний для событий и задач |
 
 Мы **не** собираем: точное местоположение, контакты, рекламные идентификаторы, историю браузера, аудио с микрофона вне записей, которые вы делаете явно, аналитику нажатий внутри приложения.
@@ -197,7 +197,7 @@ EvoNotes — это персональный органайзер для зам�
 ## 4. Где хранятся ваши данные
 
 - **На вашем устройстве**: в приватном хранилище приложения (SQLite + SharedPreferences). Другие приложения не имеют к нему доступа.
-- **На нашем сервере** (`avzory.tech`): запись об аккаунте и синхронизированная копия контента — пока существует ваш аккаунт.
+- **На нашем сервере** (`avzory.com`): запись об аккаунте и синхронизированная копия контента — пока существует ваш аккаунт.
 - **На вашем Google Диске или Яндекс Диске**: если вы выбрали синхронизацию через диск (п. 2.5) — ваш контент и его копии за последние 7 дней, пока вы их не удалите.
 - **Google / Firebase**: если вы используете вход через Google, Google аутентифицирует вас по своей политике конфиденциальности (https://policies.google.com/privacy). Мы получаем только email, имя и одноразовый ID token.
 - **GitHub** (`Arty2904/Config`): там лежит **только** публичный конфиг обновлений (минимальная версия, ссылки на обновление, адрес сервера). Никакие пользовательские данные туда не отправляются.
